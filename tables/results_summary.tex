@@ -1,0 +1,18 @@
+% IEEE table style: caption ABOVE the table, horizontal rules only (no vertical lines).
+% Replace all [TBD: ...] entries exclusively with verified experimental or review data.
+\begin{table}[t]
+    \caption{Placeholder Summary of Primary Results}
+    \label{tab:results_summary}
+    \centering
+    \footnotesize
+    \setlength{\tabcolsep}{5pt}
+    \begin{tabular}{@{}lccc@{}}
+        \toprule
+        \textbf{Method / Setting} & \textbf{\placeholder{Metric 1}} & \textbf{\placeholder{Metric 2}} & \textbf{\placeholder{Metric 3}} \\
+        \midrule
+        \placeholder{Baseline 1} & \tbd{val} & \tbd{val} & \tbd{val} \\
+        \placeholder{Baseline 2} & \tbd{val} & \tbd{val} & \tbd{val} \\
+        \placeholder{Proposed / Target} & \tbd{val} & \tbd{val} & \tbd{val} \\
+        \bottomrule
+    \end{tabular}
+\end{table}

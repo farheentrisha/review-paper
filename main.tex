@@ -1,0 +1,102 @@
+% !TEX program = pdflatex
+% !BIB program = bibtex
+%
+% Official IEEEtran conference paper template (modular multi-file layout).
+% Compilation: see README.md or run .\build.ps1 (Windows / MiKTeX).
+
+\documentclass[conference]{IEEEtran}
+
+% Uncomment the following line only if you use \thanks{} in conference mode
+% (e.g., for funding agency acknowledgments in the title/author footnote).
+% \IEEEoverridecommandlockouts
+
+% -------------------------------------------------------------------------
+% Encoding and Core Packages
+% -------------------------------------------------------------------------
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{cite}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{textcomp}
+\usepackage{xcolor}
+\usepackage{url}
+
+% Keep hyperref near the end of the preamble.
+% hidelinks avoids colored boxes in IEEE manuscripts.
+% If your conference uses IEEE PDF eXpress and forbids PDF bookmarks,
+% add bookmarks=false inside the option list.
+\usepackage[hidelinks]{hyperref}
+
+% Graphics search path
+\graphicspath{{figures/}}
+
+% -------------------------------------------------------------------------
+% Placeholder Macros (Drafting Aid)
+% -------------------------------------------------------------------------
+% Set \showplaceholdersfalse to remove draft coloring while keeping explicit
+% [TBD: ...] / [...] markers visible until every placeholder is replaced.
+\newif\ifshowplaceholders
+\showplaceholderstrue
+
+\newcommand{\tbd}[1]{%
+    \ifshowplaceholders\textcolor{red!70!black}{[TBD: #1]}\else[TBD: #1]\fi%
+}
+\newcommand{\placeholder}[1]{%
+    \ifshowplaceholders\textcolor{blue!65!black}{[#1]}\else[#1]\fi%
+}
+
+% -------------------------------------------------------------------------
+% Title and Author Information
+% -------------------------------------------------------------------------
+\title{\placeholder{Paper Title: Concise, Descriptive, and Aligned With Scope}}
+
+\author{
+    \IEEEauthorblockN{
+        \placeholder{First Author}\IEEEauthorrefmark{1},
+        \placeholder{Second Author}\IEEEauthorrefmark{2}, and
+        \placeholder{Third Author}\IEEEauthorrefmark{1}
+    }
+    \IEEEauthorblockA{
+        \IEEEauthorrefmark{1}\placeholder{Department Name, Institution Name}\\
+        \placeholder{City, Country}\\
+        Email: \placeholder{first.author@institution.edu}, \placeholder{third.author@institution.edu}
+    }
+    \IEEEauthorblockA{
+        \IEEEauthorrefmark{2}\placeholder{Department Name, Institution Name}\\
+        \placeholder{City, Country}\\
+        Email: \placeholder{second.author@institution.edu}
+    }
+}
+
+% -------------------------------------------------------------------------
+% Document Body
+% -------------------------------------------------------------------------
+\begin{document}
+
+\maketitle
+
+% Sections (each maintained in its own .tex file under sections/)
+\input{sections/abstract}
+\input{sections/introduction}
+\input{sections/related_work}
+\input{sections/methodology}
+\input{sections/results_and_discussion}
+\input{sections/conclusion}
+
+% Optional Acknowledgment section (uncomment if applicable)
+% \section*{Acknowledgment}
+% \tbd{Acknowledge funding sources, grant numbers, or contributors here.}
+
+% -------------------------------------------------------------------------
+% References (IEEEtran BibTeX Style)
+% -------------------------------------------------------------------------
+% To balance the two columns on the final page, uncomment and set N to the
+% reference number where the column break should occur:
+% \IEEEtriggeratref{N}
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+
+\end{document}

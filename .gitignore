@@ -1,0 +1,25 @@
+# LaTeX build outputs and auxiliary files
+build/
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+*.lof
+*.lot
+*.nav
+*.snm
+*.vrb
+*.xdv
+
+# Compiled PDF (uncomment if you prefer not to track generated PDFs in Git)
+main.pdf
+
+# Windows / editor metadata
+Thumbs.db
+Desktop.ini
+.DS_Store
