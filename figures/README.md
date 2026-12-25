@@ -6,9 +6,9 @@ Store all paper figures inside this directory. `main.tex` configures `\graphicsp
 - **Diagrams, flowcharts, and plots:** Vector **PDF** (preferred for `pdflatex`) or **EPS** (converted automatically via `epstopdf` if needed).
 - **Photographs and raster images:** **PNG** or **TIFF** at 300--600 DPI (avoid low-resolution JPEGs for charts or text).
 
-## Recommended Widths (`IEEEtran` conference)
-- Single-column figure (`figure`): `\columnwidth` (~3.5 in / 88.9 mm).
-- Two-column figure (`figure*`): `\textwidth` (~7.16 in / 181.9 mm).
+## Recommended Widths (`IEEEtran` conference, single-column)
+- Default single-column figure (`figure`): `\columnwidth` equals `\textwidth` (~7.16 in / 181.9 mm). Use a fraction such as `0.7\textwidth`–`0.9\textwidth` when full width would look oversized.
+- If switching back to two-column mode (removing `onecolumn` from `main.tex`), single-column figures span `\columnwidth` (~3.5 in / 88.9 mm) and full-width figures use `figure*` (`\textwidth` ≈ 7.16 in).
 
 ## IEEE Style Reminders
 - Place figure captions **below** the figure.

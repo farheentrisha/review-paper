@@ -1,6 +1,6 @@
 # IEEE Conference Paper Project (LaTeX / MiKTeX)
 
-A modular LaTeX project structured with the official `IEEEtran` conference document class and IEEE BibTeX citation style, configured for Windows PDF compilation using MiKTeX.
+A modular LaTeX project structured with the official `IEEEtran` conference document class in **single-column** mode (`\documentclass[conference,onecolumn]{IEEEtran}`) and IEEE BibTeX citation style, configured for Windows PDF compilation using MiKTeX.
 
 All sections, tables, figures, and bibliography entries currently use explicit **placeholders** (`\tbd{...}`, `\placeholder{...}`, and `[PLACEHOLDER]` BibTeX records). No citations, datasets, experimental results, or numerical findings are fabricated.
 
@@ -131,5 +131,5 @@ Uses the included `.latexmkrc` configuration.
 - [ ] Replace all `[PLACEHOLDER]` entries in `references.bib` with verified references and remove unused entries.
 - [ ] Replace placeholder `\fbox` figures with final high-resolution plots/diagrams in `figures/`.
 - [ ] Verify zero undefined citations, undefined references, or `Overfull \hbox` warnings in `build/main.log`.
-- [ ] Check whether your target IEEE venue requires `bookmarks=false` in `hyperref` (IEEE PDF eXpress compliance) or `\IEEEtriggeratref{N}` to balance the final page's columns.
+- [ ] Check whether your target IEEE venue requires two-column camera-ready layout (remove `onecolumn` from `\documentclass` in `main.tex`, and optionally use `\IEEEtriggeratref{N}` to balance the final page's columns) or `bookmarks=false` in `hyperref` (IEEE PDF eXpress compliance).
 - [ ] Review all reported numbers, units, tables, and claims against verified primary sources.

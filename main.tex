@@ -4,7 +4,7 @@
 % Official IEEEtran conference paper template (modular multi-file layout).
 % Compilation: see README.md or run .\build.ps1 (Windows / MiKTeX).
 
-\documentclass[conference]{IEEEtran}
+\documentclass[conference,onecolumn]{IEEEtran}
 
 % Uncomment the following line only if you use \thanks{} in conference mode
 % (e.g., for funding agency acknowledgments in the title/author footnote).
@@ -93,8 +93,9 @@
 % -------------------------------------------------------------------------
 % References (IEEEtran BibTeX Style)
 % -------------------------------------------------------------------------
-% To balance the two columns on the final page, uncomment and set N to the
-% reference number where the column break should occur:
+% Note: IEEEtran conference papers are typically two-column for camera-ready.
+% Remove "onecolumn" above if switching back to two-column layout.
+% In two-column mode, uncomment and set N to balance the last page's columns:
 % \IEEEtriggeratref{N}
 \bibliographystyle{IEEEtran}
 \bibliography{references}
