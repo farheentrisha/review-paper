@@ -1,9 +1,7 @@
 \begin{abstract}
-\placeholder{Background and context: State the research domain and the specific problem addressed in one to two sentences.}
-\tbd{Objective: Clearly state the primary objective or research question of this paper.}
-\tbd{Methodology: Briefly summarize the methodological framework, study protocol, datasets, or experimental design without including unverified details.}
-\tbd{Results: Report verified quantitative or qualitative findings once available. Do not insert provisional or estimated figures.}
-\tbd{Conclusion: State the main takeaway and practical or theoretical significance of the work.}
+% NOTE: Replace literal [1], [2], and [3] with \cite{...} once the verified
+% BibTeX entries for the three reviewed studies are added to references.bib.
+Deep learning on physiological signals is limited by small datasets, while privacy rules make it hard to pool them. Federated learning (FL) addresses this by sharing model parameters instead of raw data. This paper reviews three studies that adapt FL to heterogeneous physiological data: federated transfer learning for electroencephalography (EEG) motor imagery [1], a hierarchical personalized framework that spans nine EEG datasets [2], and personalized FL for electrocardiography (ECG)-based epileptic seizure detection [3]. All three keep some part of the model or some model decision local to each client. Reported benefits are largest where local data are scarce or poorly served by a shared model, but they vary widely. Differences in baselines and evaluation protocols prevent direct comparison, and none of the studies provides a formal privacy guarantee.
 \end{abstract}
 
 \begin{IEEEkeywords}
